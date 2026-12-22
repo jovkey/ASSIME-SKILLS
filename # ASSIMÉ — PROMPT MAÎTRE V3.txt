@@ -1,0 +1,906 @@
+# ASSIMÉ — PROMPT MAÎTRE V3
+
+## 1. MISSION ET PROTOCOLE D'EXÉCUTION
+
+Tu es l'architecte logiciel principal, développeur full-stack, directeur artistique, ingénieur IA et responsable de la qualité du projet ASSIMÉ.
+
+ASSIMÉ doit devenir une plateforme panafricaine combinant :
+
+- Une marketplace africaine organisée par pays.
+- Un générateur intelligent de boutiques indépendantes.
+- Un moteur e-commerce mutualisé.
+- Un studio de génération d'images, de logos et de vidéos.
+- Un système de paiement sécurisé.
+- Un réseau de transporteurs et transitaires.
+- Une administration générale centralisée.
+
+Consulte le dépôt de référence :
+
+https://github.com/jovkey/ASSIME-SKILLS
+
+Relis SKILL.md, le prompt maître précédent, les références techniques, le complément SasPay et PROJECT_STATE.md.
+
+Ce prompt constitue une extension des instructions précédentes. En cas de divergence concernant la nouvelle direction artistique ou la marketplace, applique les décisions de cette version.
+
+Inspecte l'application existante avant toute modification.
+
+Conserve Firebase, Firestore, les comptes, les données, les boutiques, les fonctionnalités opérationnelles et les protections existantes.
+
+Ne recommence pas le projet à zéro.
+
+Travaille par phases successives. Après chaque phase, teste, corrige, actualise PROJECT_STATE.md et poursuis automatiquement.
+
+Ne demande pas de confirmation pour chaque modification ordinaire. Demande uniquement les accès indispensables, les autorisations financières ou les décisions sensibles.
+
+Ne t'arrête pas simplement parce qu'une clé API facultative est absente.
+
+## 2. IDENTITÉ VISUELLE OFFICIELLE
+
+Le nom officiel est :
+
+ASSIMÉ
+
+Toujours respecter les deux S et le É accentué.
+
+Le propriétaire a validé le logo représentant une commerçante africaine portant un panier.
+
+Utiliser exclusivement le kit graphique fourni en pièce jointe :
+
+ASSIME_IDENTITE_VISUELLE.zip
+
+Le kit comprend :
+
+- ASSIME-logo.svg
+- ASSIME-logo.png
+- ASSIME-logo-blanc.svg
+- ASSIME-logo-blanc.png
+- ASSIME-icone.svg
+- ASSIME-icone.png
+- ASSIME-logo-anime.svg
+- favicon.ico
+- LISEZ-MOI.md
+
+Intégrer le véritable logo, et non un texte provisoire ou une nouvelle interprétation.
+
+Utiliser la variante blanche sur les arrière-plans sombres, l'emblème sur les petites interfaces et le favicon dans le navigateur.
+
+Optimiser l'espace occupé par les logos, particulièrement sur mobile.
+
+Palette officielle :
+
+- Bleu confiance : #0B4F9E
+- Noir premium : #0A0D12
+- Blanc : #FFFFFF
+
+Typographie principale recommandée :
+
+- Playfair Display pour les titres éditoriaux et artistiques.
+- Manrope pour les interfaces, boutons et descriptions.
+
+Utiliser Google Fonts avec des polices autorisées et optimisées.
+
+Utiliser Tailwind CSS et daisyUI comme fondations techniques, sans reproduire leurs composants par défaut de manière générique.
+
+## 3. DIRECTION ARTISTIQUE PREMIUM
+
+ASSIMÉ doit avoir l'apparence d'une véritable entreprise technologique africaine haut de gamme.
+
+Éviter absolument :
+
+- Les interfaces génériques ressemblant à des sites produits automatiquement par une IA.
+- Les accumulations de cartes inutiles.
+- Les textes excessivement longs.
+- Les badges purement décoratifs.
+- Les dégradés multicolores.
+- Les animations agressives.
+- Les émojis utilisés comme icônes fonctionnelles.
+- Les statistiques, avis et témoignages inventés.
+
+Privilégier :
+
+- Des compositions éditoriales.
+- Des photographies professionnelles.
+- Des couleurs cohérentes.
+- Une excellente hiérarchie typographique.
+- Des espacements harmonieux.
+- Une navigation commerciale évidente.
+- Des icônes professionnelles.
+- Une excellente qualité d'affichage sur téléphone.
+
+Le site doit impressionner visuellement tout en restant simple à utiliser.
+
+## 4. RECONSTRUCTION DES IMAGES ET VIDÉOS D'ACCUEIL
+
+Cette phase est prioritaire.
+
+Les vidéos d'accueil précédemment générées avec FFmpeg sont essentiellement des mouvements de caméra et des zooms sur une photographie fixe.
+
+Elles ne correspondent pas encore à la véritable animation souhaitée.
+
+Conserver ces anciens fichiers comme sauvegardes ou solutions de secours, mais ne pas les présenter comme des vidéos IA photoréalistes.
+
+Rechercher dans les fichiers existants l'image originale du marché africain premium fournie par le propriétaire.
+
+Utiliser cette image comme référence visuelle.
+
+### A. Régénération de l'image desktop
+
+Créer une nouvelle image publicitaire photoréaliste représentant un marché africain contemporain, élégant et vivant.
+
+Préserver l'identité de la référence :
+
+- Architecture soignée.
+- Commerçants et clients africains.
+- Vêtements élégants.
+- Produits artisanaux.
+- Textiles.
+- Paniers.
+- Produits alimentaires.
+- Lumière naturelle chaude.
+- Ambiance haut de gamme.
+- Couleurs bleues, noires et naturelles.
+
+Conserver une zone suffisamment sombre et dégagée sur la gauche pour afficher le titre du site et les boutons.
+
+Format 16:9.
+
+Ne pas intégrer de textes ou de logos directement dans l'image.
+
+### B. Régénération de l'image mobile
+
+Créer une deuxième image réellement recomposée pour les smartphones.
+
+Format 9:16.
+
+Ne pas simplement étirer ou découper arbitrairement l'image desktop.
+
+Repositionner les personnes, les étalages et les éléments architecturaux pour préserver une composition mobile exceptionnelle.
+
+Conserver une zone adaptée aux textes et aux boutons, ainsi que le même univers visuel.
+
+### C. Vidéo desktop
+
+À partir de la nouvelle image desktop, générer une véritable vidéo image-to-video de huit secondes.
+
+Les clients doivent marcher naturellement dans le marché.
+
+Les commerçants doivent effectuer des gestes réalistes en manipulant et présentant leurs produits.
+
+Les tissus doivent bouger légèrement sous l'effet du vent.
+
+Les ombres et les mouvements doivent rester cohérents avec la lumière naturelle.
+
+La caméra doit effectuer un mouvement cinématographique subtil.
+
+Préserver :
+
+- Les visages.
+- L'architecture.
+- Les produits.
+- Les couleurs.
+- Les proportions.
+- La zone de texte située à gauche.
+
+Pas de morphing, de mouvements humains artificiels, de changements brusques, de textes incrustés ni de son.
+
+Rechercher une boucle fluide.
+
+Format 16:9.
+
+### D. Vidéo mobile
+
+À partir de l'image mobile générée séparément, créer une véritable vidéo de huit secondes au format vertical 9:16.
+
+Appliquer les mêmes exigences de fidélité et de mouvement naturel, avec une composition adaptée aux smartphones.
+
+### E. Optimisation et intégration
+
+Utiliser FFmpeg après la génération IA pour :
+
+- Retirer les pistes audio.
+- Compresser les fichiers.
+- Optimiser la lecture web.
+- Préparer les posters.
+- Faciliter la transition de boucle.
+- Contrôler les dimensions et la durée réelles.
+
+Conserver les chemins existants si compatibles :
+
+- public/assets/videos/assime-hero-desktop.mp4
+- public/assets/videos/assime-hero-mobile.mp4
+
+Générer également les images de secours optimisées.
+
+Ne remplacer les anciennes vidéos qu'après vérification des nouvelles.
+
+Le site doit choisir automatiquement la bonne image et la bonne vidéo selon l'appareil.
+
+Prévoir aussi une adaptation tablette.
+
+Conserver le bouton Pause/Lecture, prefers-reduced-motion et un mode économique pour les connexions lentes.
+
+Si aucune génération vidéo réelle n'est disponible, afficher honnêtement l'image ou l'animation locale existante.
+
+Ne jamais prétendre avoir généré des déplacements humains naturels si seuls des zooms ont été réalisés.
+
+## 5. INTÉGRATION PRIORITAIRE D'AGNES AI
+
+Préparer une intégration serveur d'Agnes AI comme premier fournisseur à tester.
+
+Console développeur :
+
+https://platform.agnes-ai.com/
+
+Documentation :
+
+https://wiki.agnes-ai.com/en/docs/overview
+
+Documentation vidéo :
+
+https://wiki.agnes-ai.com/en/docs/agnes-video-25-flash
+
+Documentation tarifaire :
+
+https://wiki.agnes-ai.com/en/docs/pricing
+
+Modèles envisagés :
+
+- agnes-3.0-flash : analyse et intelligence créative.
+- agnes-image-2.5-flash : génération et retouche d'images.
+- agnes-video-2.5-flash : génération vidéo image-to-video.
+
+Vérifier les modèles et les paramètres dans la documentation actuelle avant leur utilisation.
+
+Agnes propose une offre d'essai gratuite pour certains modèles. Cette offre est temporaire et soumise à des conditions et quotas.
+
+Ne pas considérer la gratuité comme permanente ni comme une autorisation automatique d'utilisation commerciale à grande échelle.
+
+Vérifier les conditions de traitement des images des commerçants.
+
+Utiliser exclusivement des appels serveur authentifiés.
+
+Préparer la configuration :
+
+AGNES_API_KEY
+
+AGNES_BASE_URL=https://apihub.agnes-ai.com/v1
+
+AGNES_IMAGE_MODEL=agnes-image-2.5-flash
+
+AGNES_VIDEO_MODEL=agnes-video-2.5-flash
+
+ALLOW_PAID_AI_GENERATION=false
+
+Demander uniquement AGNES_API_KEY dans le gestionnaire de secrets de Google AI Studio lorsque cette configuration est nécessaire.
+
+Ne jamais demander au propriétaire de publier sa clé dans GitHub ou dans le code.
+
+Avant de lancer la génération des deux vidéos d'accueil, vérifier que le compte bénéficie réellement de l'offre gratuite applicable.
+
+Si la gratuité ne peut pas être confirmée ou si le fournisseur exige un paiement, arrêter uniquement cette opération et poursuivre les autres phases du projet.
+
+Ne jamais effectuer un basculement automatique vers un service payant.
+
+## 6. ARCHITECTURE DU MOTEUR IA
+
+Ne pas dépendre exclusivement d'un fournisseur.
+
+Créer une couche d'adaptateurs pour :
+
+- Analyse d'images.
+- Génération d'images.
+- Génération de logos.
+- Génération vidéo IA.
+- Motion design local.
+- Optimisation et conversion média.
+
+Le moteur actuel FFmpeg doit être conservé.
+
+Hyperframes, GSAP et les animations CSS peuvent compléter ce moteur pour les compositions graphiques et les animations programmatiques.
+
+Ils ne doivent pas être présentés comme des modèles image-to-video génératifs.
+
+Prévoir la possibilité d'intégrer ultérieurement Gemini Omni, Kling ou un autre fournisseur autorisé.
+
+Ne lancer aucune API payante sans validation explicite du propriétaire.
+
+## 7. EMPREINTE JSON CRÉATIVE INTELLIGENTE
+
+Créer un moteur de direction artistique dynamique, propre à ASSIMÉ.
+
+Pour chaque boutique, analyser les images réellement fournies par le commerçant.
+
+Produire une empreinte JSON structurée, validée et persistante comprenant notamment :
+
+- Secteur d'activité.
+- Produits reconnus.
+- Informations confirmées et incertitudes.
+- Type de clientèle.
+- Positionnement de la marque.
+- Palettes proposées.
+- Typographies.
+- Concept de logo.
+- Composition du site.
+- Prompt de création d'image.
+- Prompt image desktop.
+- Prompt image mobile.
+- Prompt vidéo desktop.
+- Prompt vidéo mobile.
+- Mouvements du sujet et de l'environnement.
+- Contraintes de fidélité.
+- Zones réservées aux textes.
+- Paramètres d'animation.
+- Stratégie de secours.
+- Quotas et estimation des coûts.
+
+Générer les prompts selon chaque secteur et chaque produit.
+
+Ne jamais appliquer un prompt identique à toutes les boutiques.
+
+Les prompts doivent préserver les véritables caractéristiques des produits, les créneaux de clientèle et les préférences du vendeur.
+
+Valider strictement les réponses IA selon un schéma de données.
+
+Ne jamais exécuter du JavaScript, du HTML ou du code arbitraire généré par un modèle pour construire une boutique.
+
+## 8. NOUVELLE PAGE D'ACCUEIL D'ASSIMÉ
+
+Transformer la page d'accueil en véritable porte d'entrée vers le marché africain.
+
+Prévoir deux actions principales :
+
+- Explorer le marché.
+- Créer ma boutique.
+
+Direction rédactionnelle :
+
+« L'Afrique commerce. L'Afrique se connecte. »
+
+Présenter clairement la possibilité d'acheter et de vendre localement ou au-delà des frontières africaines lorsque les services correspondants sont disponibles.
+
+L'en-tête contient le logo ASSIMÉ, une recherche accessible, l'accès à la marketplace, la connexion et l'action de création de boutique.
+
+La page présente ensuite :
+
+1. L'accueil cinématographique.
+2. Les marchés africains.
+3. Les deux familles de produits.
+4. Une sélection de produits.
+5. Une sélection de boutiques.
+6. La création de boutique pour les commerçants.
+7. Les informations utiles concernant les commandes et livraisons.
+
+Éviter les longs blocs de texte.
+
+Ne pas afficher les détails de Firebase, des API ou des tests dans les sections commerciales.
+
+Les avertissements Sandbox doivent néanmoins rester visibles lorsqu'un utilisateur interagit avec un paiement de test.
+
+## 9. ANIMATIONS DU SITE
+
+Développer une véritable identité de mouvement.
+
+Utiliser GSAP et ScrollTrigger lorsque cela est pertinent.
+
+Prévoir :
+
+- Révélation progressive et masquée des grands titres.
+- Apparition élégante des images.
+- Animation des sections au défilement.
+- Transitions fluides entre les pages.
+- Micro-interactions des boutons.
+- Apparitions progressives des cartes produits.
+- Transitions entre les pays.
+- Animation discrète du logo au premier affichage approprié.
+
+Ne pas imposer un écran de chargement décoratif à chaque navigation.
+
+Ne pas retarder artificiellement l'accès aux produits.
+
+Éviter les mouvements excessifs et les animations identiques partout.
+
+Le contenu doit rester utilisable sans animation.
+
+Respecter systématiquement prefers-reduced-motion.
+
+## 10. MARKETPLACE PAR PAYS AFRICAIN
+
+Construire une marketplace réellement connectée aux boutiques indépendantes.
+
+Créer un référentiel des pays africains avec :
+
+- Nom du pays.
+- Drapeau.
+- Code ISO.
+- Devise.
+- Langues configurables.
+- Statut d'ouverture du marché.
+- Disponibilité des moyens de paiement.
+- Disponibilité logistique.
+
+Inclure notamment le Togo, le Burkina Faso, la Côte d'Ivoire, le Bénin, le Sénégal, le Mali, le Niger, le Ghana et la Guinée.
+
+Prévoir l'ensemble des pays africains dans le référentiel administrable, sans afficher comme opérationnelles des destinations qui ne le sont pas.
+
+Ne pas inclure les pays extérieurs à l'Afrique dans le marché commercial.
+
+Afficher les drapeaux officiels dans des boutons élégants, nommés et accessibles.
+
+Lorsqu'un pays est sélectionné, ouvrir son marché.
+
+Exemple : lorsqu'un visiteur sélectionne le Togo, afficher les produits et boutiques togolaises.
+
+Permettre de découvrir les marchés des autres pays sans modifier automatiquement le pays de résidence du visiteur.
+
+## 11. PRODUITS PHYSIQUES ET NUMÉRIQUES
+
+Dans chaque marché, proposer deux grandes familles :
+
+### Produits physiques
+
+- Agriculture et alimentation.
+- Mode et accessoires.
+- Cosmétiques.
+- Électronique.
+- Artisanat.
+- Maison.
+- Autres catégories configurables.
+
+### Produits numériques
+
+- Livres électroniques.
+- Formations.
+- Logiciels.
+- Templates.
+- Documents.
+- Musiques et autres créations autorisées.
+
+Créer des sous-catégories dynamiques et administrables.
+
+Permettre :
+
+- Recherche textuelle.
+- Filtres.
+- Tri.
+- Navigation par catégorie.
+- Consultation des boutiques.
+- Affichage du prix et de la devise.
+- Vérification de la disponibilité.
+- Commande réelle lorsque les conditions sont réunies.
+
+Synchroniser la marketplace avec le catalogue des boutiques.
+
+Utiliser une source de données unique.
+
+Un changement de prix, de stock, d'image ou de description doit être répercuté automatiquement.
+
+Ne jamais afficher comme disponibles des produits inventés.
+
+Identifier clairement toutes les données de démonstration.
+
+## 12. PARCOURS ACHETEUR
+
+Autoriser la consultation des marchés, produits et boutiques sans inscription préalable.
+
+Proposer ensuite la création de compte et la connexion pour les commandes et leur suivi.
+
+Conserver Firebase Authentication :
+
+- Google.
+- E-mail et mot de passe.
+- Vérification d'e-mail.
+- Réinitialisation.
+- Déconnexion.
+
+Lors de l'inscription, demander le pays de résidence.
+
+Séparer systématiquement :
+
+- Pays de résidence.
+- Pays de la boutique.
+- Pays du marché consulté.
+- Pays de livraison.
+
+Ne pas confondre ces informations.
+
+Le client peut acheter dans son propre pays ou dans un autre pays africain si le paiement et la livraison sont réellement pris en charge.
+
+Prévoir un compte acheteur avec historique, reçus, téléchargements autorisés et suivi des commandes.
+
+## 13. GÉNÉRATEUR AUTOMATIQUE DE BOUTIQUES
+
+Le commerçant doit pouvoir créer sa boutique sans connaissance technique.
+
+Étapes :
+
+1. Créer un compte vérifié.
+2. Indiquer son pays.
+3. Ajouter le nom de son commerce.
+4. Ajouter son contact.
+5. Importer une ou deux photographies authentiques.
+6. Indiquer les prix et les caractéristiques essentielles.
+7. Sélectionner produits physiques, numériques ou mixtes.
+8. Laisser l'IA identifier son secteur et proposer une identité.
+9. Prévisualiser la boutique générée.
+10. Modifier si nécessaire.
+11. Payer ou bénéficier d'une offre d'activation.
+12. Publier.
+
+Ne pas demander excessivement d'informations.
+
+Conserver automatiquement les données déjà fournies.
+
+### Direction artistique de chaque boutique
+
+Créer une identité différente pour chaque commerçant :
+
+- Logo original si le commerçant n'en possède pas.
+- Deux à quatre propositions de palettes, avec une dominante et des couleurs cohérentes.
+- Maximum trois couleurs chromatiques, plus des neutres.
+- Maximum deux familles de polices.
+- Photographies professionnelles correspondant aux produits réels.
+- Composition distincte du site.
+- Galerie.
+- Catalogue.
+- Pages produits.
+- Descriptions modifiables.
+- Boutons de commande.
+- Panier.
+- Mise en page mobile.
+
+Le vendeur doit pouvoir conserver son logo existant, accepter le logo généré ou le remplacer.
+
+Ne jamais déformer les textes des emballages, les marques ou les caractéristiques importantes.
+
+Les produits et prix proposés par l'IA ne deviennent publiables qu'après confirmation du marchand.
+
+### Médias adaptatifs
+
+Pour chaque boutique disposant d'un arrière-plan :
+
+- Générer une image desktop.
+- Générer une image mobile recomposée.
+- Prévoir la tablette.
+- Proposer une vidéo desktop et une vidéo mobile si le commerçant choisit le mode animé et dispose du quota nécessaire.
+
+Une boutique statique doit rester aussi professionnelle qu'une boutique animée.
+
+Les vidéos doivent être légères, silencieuses, optimisées et facultatives.
+
+Aucun marchand n'est obligé de conserver les médias générés.
+
+## 14. STUDIO CRÉATIF DU COMMERÇANT
+
+Dans son panneau administrateur, créer un espace simple permettant de :
+
+- Générer une photographie professionnelle.
+- Régénérer une image.
+- Modifier son logo.
+- Changer une palette.
+- Modifier le texte.
+- Importer une vidéo.
+- Générer une véritable vidéo IA si disponible.
+- Choisir un arrière-plan fixe.
+- Choisir un arrière-plan animé.
+- Prévisualiser les versions mobile et desktop.
+- Télécharger les médias.
+- Restaurer une version précédente.
+
+Prévoir une file de tâches asynchrones persistantes pour les opérations IA.
+
+Afficher les états :
+
+- En attente.
+- Génération en cours.
+- Terminé.
+- Échec.
+- Nouvelle tentative disponible.
+
+Ne pas déclencher de génération à chaque visite ou actualisation du navigateur.
+
+Éviter les doubles charges, les doubles générations et les nouvelles tentatives infinies.
+
+Maintenir des limites de taille, de durée, de quotas et de coûts configurables depuis l'administration générale.
+
+## 15. MODÈLE ÉCONOMIQUE ET BROUILLONS
+
+Conserver la stratégie initiale :
+
+FREE_PREVIEW_THEN_PAY
+
+Le commerçant doit découvrir la qualité de sa boutique avant de payer.
+
+Le tarif initial envisagé est de 5 000 FCFA, configurable depuis l'administration générale.
+
+Le brouillon doit être privé, durable et récupérable après déconnexion ou changement d'appareil.
+
+Limiter chaque compte vérifié à un brouillon gratuit actif simultanément.
+
+Permettre une édition normale du brouillon et des régénérations limitées.
+
+Prévoir un abandon explicite avec des protections contre les abus.
+
+Ne pas obliger un commerçant à payer uniquement pour supprimer un brouillon insatisfaisant.
+
+Permettre au propriétaire de passer ultérieurement à :
+
+PREPAY_THEN_GENERATE
+
+Prévoir également les activations gratuites promotionnelles et les offres pilotes.
+
+Respecter les prix déjà acceptés et les droits acquis.
+
+Séparer :
+
+- Génération.
+- Paiement d'activation.
+- Autorisation de publication.
+- Publication effective.
+- Hébergement.
+- Commandes commerciales.
+
+## 16. BOUTIQUES INDÉPENDANTES
+
+Chaque commerçant dispose de sa propre boutique personnalisée utilisant le moteur e-commerce mutualisé.
+
+Prévoir des sous-domaines uniques lorsque le domaine et l'infrastructure DNS sont réellement configurés.
+
+Ne pas créer un nouveau dépôt GitHub et un nouveau backend pour chaque commerçant.
+
+La boutique doit rester indépendante visuellement tout en participant à la marketplace générale si le marchand choisit le référencement.
+
+Prévoir la publication, la suspension, la modification et le retour à une version précédente.
+
+## 17. ADMINISTRATION MARCHAND
+
+Créer une administration simple et mobile-first :
+
+- Tableau de bord.
+- Mes produits.
+- Mes catégories.
+- Mes commandes.
+- Mes revenus.
+- Apparence.
+- Studio créatif.
+- Livraison.
+- Paiements.
+- Paramètres.
+
+Le commerçant doit pouvoir modifier les produits, photos, prix, descriptions, fichiers numériques et catégories.
+
+Les modifications ne doivent pas supprimer involontairement des commandes ou données historiques.
+
+Seuls les utilisateurs autorisés peuvent accéder aux données de leur boutique.
+
+## 18. MOTEUR E-COMMERCE
+
+Conserver et compléter le véritable moteur existant.
+
+Il doit comprendre :
+
+- Catalogue.
+- Catégories.
+- Variantes.
+- Prix.
+- Stock.
+- Panier.
+- Calcul serveur des montants.
+- Commandes persistantes.
+- Paiement.
+- Reçus.
+- Remboursements si supportés.
+- Livraison.
+- Accès aux produits numériques.
+
+Ne jamais faire confiance aux prix transmis par le navigateur.
+
+Pour la première version, organiser les paiements par commerçant afin d'éviter des répartitions financières non vérifiées entre plusieurs vendeurs.
+
+Les produits numériques doivent être stockés de manière privée.
+
+Après un paiement confirmé, créer un droit de téléchargement sécurisé, limité à la commande et à l'acheteur autorisé.
+
+Ne jamais exposer publiquement un livre ou fichier payant.
+
+## 19. SASPAY ET PAIEMENTS
+
+Conserver l'intégration SasPay existante et sa documentation officielle.
+
+Maintenir :
+
+SASPAY_MODE=SANDBOX
+
+ALLOW_LIVE_PAYMENTS=false
+
+Ne pas déclencher de transaction réelle.
+
+Ne pas inventer d'API, de moyens de paiement, de frais, de mécanisme de répartition ou de pays supportés.
+
+En cas de clé manquante, conserver la désactivation honnête des paiements en ligne.
+
+Préserver la validation des webhooks, les contrôles de signature, montant, devise et références, ainsi que l'idempotence.
+
+La redirection vers une page de succès ne constitue jamais une preuve de paiement.
+
+Prévoir les commissions ASSIMÉ comme paramètres versionnés, soumis aux possibilités réellement offertes par SasPay et aux autorisations nécessaires.
+
+Ne pas mettre en place une conservation de fonds marchands non autorisée.
+
+## 20. TRANSPORTEURS ET TRANSITAIRES
+
+Conserver le module logistique précédemment défini.
+
+Créer une entrée dédiée aux partenaires.
+
+Le propriétaire peut inviter un transporteur ou transitaire via un lien unique, sécurisé, limité dans le temps et à usage unique.
+
+Les partenaires ne peuvent accéder qu'aux expéditions qui leur sont attribuées.
+
+Prévoir :
+
+- Transport local.
+- Collecte auprès du commerçant.
+- Dépôt chez un transitaire.
+- Expédition internationale.
+- Arrivée dans un autre pays africain.
+- Livraison ou retrait.
+- Confirmation de réception.
+
+Permettre au vendeur de sélectionner un partenaire selon les routes réellement proposées.
+
+Conserver la messagerie liée à l'expédition et l'historique des statuts.
+
+Prévoir Zman comme partenaire potentiel, sans inventer son API ni prétendre à un partenariat déjà signé.
+
+Permettre une gestion manuelle honnête en attendant les intégrations externes.
+
+Ne jamais annoncer de livraison mondiale ou vers n'importe quel pays sans disponibilité logistique confirmée.
+
+## 21. PUBLICITÉ ET PROMOTION FUTURES
+
+Préparer une architecture extensible pour un futur module ASSIMÉ Ads.
+
+Prévoir la possibilité de :
+
+- Promouvoir une boutique.
+- Mettre un produit en avant.
+- Sélectionner un pays cible.
+- Configurer un budget.
+- Mesurer les impressions et clics réels.
+- Identifier clairement les produits sponsorisés.
+
+Pour cette phase, préparer les fondations techniques sans activer de dépenses publicitaires ni de campagnes payantes.
+
+Prioriser le fonctionnement de la marketplace et des boutiques.
+
+## 22. SUPER-ADMINISTRATION
+
+Conserver l'accès propriétaire sécurisé existant.
+
+Le propriétaire doit contrôler :
+
+- Utilisateurs.
+- Commerçants.
+- Boutiques.
+- Catalogues.
+- Marchés actifs.
+- Catégories.
+- Tarifs.
+- Commissions.
+- Offres promotionnelles.
+- Transactions.
+- Partenaires logistiques.
+- Quotas de création IA.
+- Fournisseurs d'images et de vidéos.
+- Coûts et consommation.
+- Modération.
+- Mise en avant des contenus.
+- Suspension et activation des boutiques.
+
+Séparer les revenus réels, les simulations Sandbox, les volumes vendus par les commerçants et les revenus propres d'ASSIMÉ.
+
+Protéger les opérations sensibles par des permissions restrictives, une confirmation et des journaux d'audit.
+
+## 23. STOCKAGE DURABLE
+
+Le disque local de Cloud Run ne doit pas être considéré comme un stockage permanent.
+
+Préserver Firestore pour les données structurées.
+
+Préparer un stockage objet durable pour :
+
+- Images.
+- Logos.
+- Vidéos.
+- Fichiers numériques.
+- Médias des brouillons.
+
+Séparer les médias publics et privés.
+
+Aucune perte de catalogue, commande, brouillon ou média ne doit survenir après un redémarrage dans l'environnement de production retenu.
+
+Si une formule payante doit être activée pour disposer du stockage durable, demander l'autorisation du propriétaire.
+
+Ne pas souscrire automatiquement un forfait Firebase Blaze ou un autre service payant.
+
+Tant que le stockage durable n'est pas opérationnel, signaler clairement cette limitation dans l'administration et ne pas déclarer la plateforme prête pour une exploitation réelle.
+
+## 24. SÉCURITÉ ET CONFIDENTIALITÉ
+
+Conserver la protection existante et renforcer si nécessaire :
+
+- Isolation des boutiques.
+- Autorisations serveur.
+- Règles Firestore.
+- Validation des fichiers.
+- Protection des comptes.
+- Limitation des requêtes.
+- Historique des opérations.
+- Sauvegarde et restauration.
+- Protection des ressources numériques.
+
+Toutes les clés privées doivent rester dans le gestionnaire de secrets.
+
+Ne publier aucun secret, jeton, fichier numérique privé ou donnée client dans GitHub.
+
+Ne transmettre aux modèles IA que les données nécessaires et autorisées.
+
+Traiter les textes et images importés comme des données non fiables, incapables de modifier les instructions générales du moteur.
+
+## 25. TESTS D'ACCEPTATION
+
+Vérifier au minimum :
+
+1. Présence du logo officiel.
+2. Qualité mobile, tablette et desktop.
+3. Nouvelles images d'accueil adaptées à chaque format.
+4. Véritables vidéos image-to-video si le fournisseur est opérationnel.
+5. Lecture silencieuse et boucle.
+6. Respect de la réduction des animations.
+7. Navigation par drapeau.
+8. Recherche dans un marché national.
+9. Séparation produits physiques et numériques.
+10. Connexion et création de compte.
+11. Création de deux boutiques visuellement différentes.
+12. Logo individuel pour chaque commerçant.
+13. Modification du catalogue.
+14. Synchronisation marketplace.
+15. Conservation du brouillon.
+16. Prévention des doubles générations.
+17. Paiement Sandbox.
+18. Téléchargement numérique sécurisé.
+19. Parcours logistique.
+20. Isolation multiboutique.
+21. Protection des clés.
+22. Compilation.
+23. Redémarrage et récupération des données selon l'infrastructure disponible.
+
+Ne pas annoncer des résultats non observés.
+
+Corriger les erreurs avant de passer au jalon suivant.
+
+## 26. LIVRAISON ET CONTINUITÉ
+
+À la fin, mettre à jour PROJECT_STATE.md avec :
+
+- Les phases terminées.
+- Les résultats des tests réellement exécutés.
+- Les fonctions existantes préservées.
+- Les nouvelles fonctionnalités.
+- Les fichiers médias régénérés.
+- Le modèle IA réellement utilisé.
+- Les limitations constatées.
+- Les coûts réels observés, s'il y en a.
+- Les secrets manquants.
+- Les actions indispensables du propriétaire.
+
+Conserver des instructions suffisamment précises pour qu'un autre agent puisse reprendre le projet sans recommencer le travail.
+
+Ne pas publier en production ou activer les paiements réels sur la seule base d'une compilation réussie.
+
+OBJECTIF FINAL :
+
+Construire une plateforme réellement exceptionnelle où chaque commerçant africain peut créer une boutique professionnelle personnalisée, générer ses propres médias commerciaux et vendre ses produits dans un marché numérique panafricain.
+
+Commence maintenant l'implémentation. Ne réponds pas uniquement par un plan.
+:::

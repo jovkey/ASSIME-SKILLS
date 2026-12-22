@@ -1,0 +1,14 @@
+interface:
+  display_name: ASSIMÉ — Commerce Factory V2
+  short_description: Créer des boutiques africaines originales et sécurisées
+  default_prompt: Utilise $assime-commerce-factory pour construire ou améliorer ASSIMÉ,
+    étape par étape, avec validations réelles.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,5 +1,5 @@
 interface:
-  display_name: ASSIMÉ — Commerce Factory V2
+  display_name: ASSIMÉ — Commerce Factory V2.1
   short_description: Créer des boutiques africaines originales et sécurisées
   default_prompt: Utilise $assime-commerce-factory pour construire ou améliorer ASSIMÉ,
     étape par étape, avec validations réelles.

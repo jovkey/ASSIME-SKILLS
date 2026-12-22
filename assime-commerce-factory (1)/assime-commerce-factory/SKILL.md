@@ -2,7 +2,7 @@
 name: assime-commerce-factory
 description: Build, extend, audit, or generate ASSIMÉ, an Africa-first multi-merchant e-commerce SaaS and AI storefront factory, or reusable independent storefronts from merchant photos. Use for autonomous agentic development, tenant isolation, shop provisioning and custom domains, distinctive AI art direction, product catalogs, merchant dashboards, physical and digital fulfillment, centralized payment adapters and direct merchant settlement, commercial plans, deployment, and gated testing. Also use when creating a portable master prompt for another coding agent.
 ---
-# ASSIMÉ Commerce Factory — V2
+# ASSIMÉ Commerce Factory — V2.1
 
 ## Mission
 
@@ -40,7 +40,7 @@ Follow the gates in execution.md; adapt to existing repo without breaking compat
 3. AI creator: intake, sector inference, creative brief, distinct theme specification, image/video jobs, generated drafts, preview/approval, publication.
 4. Admin: simple merchant catalog/order/media/theme editing, settings, domain/account setup; separate super-admin controls for all stores, activation timing/plan, fees, countries, payout, AI quotas/costs, carriers, moderation, audit and support.
 5. Payments: provider contract, sandbox, verified adapters, idempotent webhooks, fee ledger, refunds, settlement reconciliation, activation billing.
-6. Fulfillment: authorized digital downloads, physical orders, WhatsApp, local/cross-border carrier directory and transparent manual status.
+6. Fulfillment: authorized digital downloads, physical orders, WhatsApp, local/cross-border carrier directory, invited partner portal, shipment case/messaging, depot handoff, verified route milestones, notifications and delivery proof/dispute with transparent manual status.
 7. Reliability: security, mobile/accessibility/performance, backups, observability, quotas, tenant isolation and end-to-end tests.
 8. Handoff: reproducible environment, migration/seed, verified test evidence, guide, blockers, staging then explicitly authorized live launch.
 
